@@ -1,0 +1,30 @@
+/* The Lantern Keeper's Last Tide: page frame around the painted canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1026; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #27356b 0%, #0b1026 62%);
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 3px #3a2c1c, 0 0 0 6px #c9a227;
+  cursor: none;
+  outline: none;
+  background: #16204a;
+}
+#game-canvas:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #3a2c1c, 0 0 0 7px #ffd968; }
+#fallback {
+  margin: 8px 2px 0;
+  color: #aebadd;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
